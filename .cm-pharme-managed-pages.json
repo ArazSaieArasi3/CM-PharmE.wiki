@@ -1,0 +1,406 @@
+{
+  "baseline_declared": false,
+  "candidate_wiki_baseline": "WB-2026.09.1",
+  "documentation_maturity": "Candidate",
+  "managed_files": [
+    "Acronyms.md",
+    "Applications-and-Boundaries.md",
+    "CM-PharmE-1.x.md",
+    "CM-PharmE-2.0.md",
+    "Citation-and-Reuse.md",
+    "Concept-Index.md",
+    "Continuity-Refinement-and-Novelty.md",
+    "Cross-Version-Comparison-Limits.md",
+    "Current-Status-and-Limitations.md",
+    "Dataset-and-Source-Index.md",
+    "Domain-and-Module-Index.md",
+    "Evaluation-Artifact-Index.md",
+    "Evaluation-and-Assurance.md",
+    "Gate-and-Claim-Dispositions.md",
+    "Glossary.md",
+    "Home.md",
+    "Project-Overview.md",
+    "Publications.md",
+    "Relation-Index.md",
+    "Repository-Artifact-Index.md",
+    "Repository-and-Branch-Policy.md",
+    "Reproducibility-Guide.md",
+    "Scope-and-Research-Boundaries.md",
+    "V1-Concepts.md",
+    "V1-Conceptual-Model.md",
+    "V1-Domain-Architecture.md",
+    "V1-Evaluation-Index.md",
+    "V1-Evaluation-and-Evidence.md",
+    "V1-Formal-Ontology.md",
+    "V1-Limitations-and-Boundaries.md",
+    "V1-Publications-and-Citation.md",
+    "V1-Relations.md",
+    "V1-Reproducibility.md",
+    "V1-Research-Design-and-Evidence-Review.md",
+    "V1-to-V2-Concept-Migration.md",
+    "V1-to-V2-Domain-Evolution.md",
+    "V1-to-V2-Evidence-and-Provenance.md",
+    "V1-to-V2-Relation-Migration.md",
+    "V1-to-V2-Research-Evolution.md",
+    "V2-Concept-and-Relation-Discovery.md",
+    "V2-Data-Infrastructure.md",
+    "V2-Dataset-Landscape-and-Provenance.md",
+    "V2-Evaluation-E1-E13.md",
+    "V2-Formal-Ontology-and-SHACL.md",
+    "V2-Human-Ontology-Review.md",
+    "V2-Limitations-and-Deferred-Work.md",
+    "V2-Manuscript-and-Claim-Traceability.md",
+    "V2-Observatory-and-Demonstrators.md",
+    "V2-Reproducibility-and-Release-Plan.md",
+    "V2-Research-Program-and-Gates.md",
+    "V2-UFO-and-OntoUML-Architecture.md",
+    "Version-and-Release-Index.md",
+    "Wiki-Authoring-Standard.md",
+    "Wiki-QA-and-Coverage.md",
+    "Wiki-Update-Register.md",
+    "Wiki-Versioning-and-Lifecycle.md",
+    "_Sidebar.md"
+  ],
+  "managed_page_count": 56,
+  "pages": [
+    {
+      "file": "Home.md",
+      "page": "Home",
+      "primary_issue": "203",
+      "slug": "Home"
+    },
+    {
+      "file": "Project-Overview.md",
+      "page": "Project Overview",
+      "primary_issue": "203",
+      "slug": "Project-Overview"
+    },
+    {
+      "file": "Current-Status-and-Limitations.md",
+      "page": "Current Status and Limitations",
+      "primary_issue": "203",
+      "slug": "Current-Status-and-Limitations"
+    },
+    {
+      "file": "Repository-and-Branch-Policy.md",
+      "page": "Repository and Branch Policy",
+      "primary_issue": "203",
+      "slug": "Repository-and-Branch-Policy"
+    },
+    {
+      "file": "Wiki-Versioning-and-Lifecycle.md",
+      "page": "Wiki Versioning and Lifecycle",
+      "primary_issue": "210",
+      "slug": "Wiki-Versioning-and-Lifecycle"
+    },
+    {
+      "file": "Wiki-Update-Register.md",
+      "page": "Wiki Update Register",
+      "primary_issue": "210",
+      "slug": "Wiki-Update-Register"
+    },
+    {
+      "file": "Wiki-Authoring-Standard.md",
+      "page": "Wiki Authoring Standard",
+      "primary_issue": "215",
+      "slug": "Wiki-Authoring-Standard"
+    },
+    {
+      "file": "CM-PharmE-1.x.md",
+      "page": "CM-PharmE 1.x",
+      "primary_issue": "204",
+      "slug": "CM-PharmE-1.x"
+    },
+    {
+      "file": "V1-Research-Design-and-Evidence-Review.md",
+      "page": "V1 Research Design and Evidence Review",
+      "primary_issue": "204",
+      "slug": "V1-Research-Design-and-Evidence-Review"
+    },
+    {
+      "file": "V1-Domain-Architecture.md",
+      "page": "V1 Domain Architecture",
+      "primary_issue": "204",
+      "slug": "V1-Domain-Architecture"
+    },
+    {
+      "file": "V1-Conceptual-Model.md",
+      "page": "V1 Conceptual Model",
+      "primary_issue": "204",
+      "slug": "V1-Conceptual-Model"
+    },
+    {
+      "file": "V1-Concepts.md",
+      "page": "V1 Concepts",
+      "primary_issue": "204",
+      "slug": "V1-Concepts"
+    },
+    {
+      "file": "V1-Relations.md",
+      "page": "V1 Relations",
+      "primary_issue": "204",
+      "slug": "V1-Relations"
+    },
+    {
+      "file": "V1-Formal-Ontology.md",
+      "page": "V1 Formal Ontology",
+      "primary_issue": "204",
+      "slug": "V1-Formal-Ontology"
+    },
+    {
+      "file": "V1-Evaluation-and-Evidence.md",
+      "page": "V1 Evaluation and Evidence",
+      "primary_issue": "204",
+      "slug": "V1-Evaluation-and-Evidence"
+    },
+    {
+      "file": "V1-Reproducibility.md",
+      "page": "V1 Reproducibility",
+      "primary_issue": "204",
+      "slug": "V1-Reproducibility"
+    },
+    {
+      "file": "V1-Publications-and-Citation.md",
+      "page": "V1 Publications and Citation",
+      "primary_issue": "204",
+      "slug": "V1-Publications-and-Citation"
+    },
+    {
+      "file": "V1-Limitations-and-Boundaries.md",
+      "page": "V1 Limitations and Boundaries",
+      "primary_issue": "204",
+      "slug": "V1-Limitations-and-Boundaries"
+    },
+    {
+      "file": "CM-PharmE-2.0.md",
+      "page": "CM-PharmE 2.0",
+      "primary_issue": "205",
+      "slug": "CM-PharmE-2.0"
+    },
+    {
+      "file": "V2-Research-Program-and-Gates.md",
+      "page": "V2 Research Program and Gates",
+      "primary_issue": "205",
+      "slug": "V2-Research-Program-and-Gates"
+    },
+    {
+      "file": "V2-Dataset-Landscape-and-Provenance.md",
+      "page": "V2 Dataset Landscape and Provenance",
+      "primary_issue": "205",
+      "slug": "V2-Dataset-Landscape-and-Provenance"
+    },
+    {
+      "file": "V2-Concept-and-Relation-Discovery.md",
+      "page": "V2 Concept and Relation Discovery",
+      "primary_issue": "205",
+      "slug": "V2-Concept-and-Relation-Discovery"
+    },
+    {
+      "file": "V2-UFO-and-OntoUML-Architecture.md",
+      "page": "V2 UFO and OntoUML Architecture",
+      "primary_issue": "205",
+      "slug": "V2-UFO-and-OntoUML-Architecture"
+    },
+    {
+      "file": "V2-Formal-Ontology-and-SHACL.md",
+      "page": "V2 Formal Ontology and SHACL",
+      "primary_issue": "205",
+      "slug": "V2-Formal-Ontology-and-SHACL"
+    },
+    {
+      "file": "V2-Data-Infrastructure.md",
+      "page": "V2 Data Infrastructure",
+      "primary_issue": "205",
+      "slug": "V2-Data-Infrastructure"
+    },
+    {
+      "file": "V2-Evaluation-E1-E13.md",
+      "page": "V2 Evaluation E1-E13",
+      "primary_issue": "205",
+      "slug": "V2-Evaluation-E1-E13"
+    },
+    {
+      "file": "V2-Human-Ontology-Review.md",
+      "page": "V2 Human Ontology Review",
+      "primary_issue": "205",
+      "slug": "V2-Human-Ontology-Review"
+    },
+    {
+      "file": "V2-Observatory-and-Demonstrators.md",
+      "page": "V2 Observatory and Demonstrators",
+      "primary_issue": "205",
+      "slug": "V2-Observatory-and-Demonstrators"
+    },
+    {
+      "file": "V2-Manuscript-and-Claim-Traceability.md",
+      "page": "V2 Manuscript and Claim Traceability",
+      "primary_issue": "205",
+      "slug": "V2-Manuscript-and-Claim-Traceability"
+    },
+    {
+      "file": "V2-Limitations-and-Deferred-Work.md",
+      "page": "V2 Limitations and Deferred Work",
+      "primary_issue": "205",
+      "slug": "V2-Limitations-and-Deferred-Work"
+    },
+    {
+      "file": "V2-Reproducibility-and-Release-Plan.md",
+      "page": "V2 Reproducibility and Release Plan",
+      "primary_issue": "205",
+      "slug": "V2-Reproducibility-and-Release-Plan"
+    },
+    {
+      "file": "V1-to-V2-Research-Evolution.md",
+      "page": "V1 to V2 Research Evolution",
+      "primary_issue": "206",
+      "slug": "V1-to-V2-Research-Evolution"
+    },
+    {
+      "file": "V1-to-V2-Concept-Migration.md",
+      "page": "V1 to V2 Concept Migration",
+      "primary_issue": "206",
+      "slug": "V1-to-V2-Concept-Migration"
+    },
+    {
+      "file": "V1-to-V2-Relation-Migration.md",
+      "page": "V1 to V2 Relation Migration",
+      "primary_issue": "206",
+      "slug": "V1-to-V2-Relation-Migration"
+    },
+    {
+      "file": "V1-to-V2-Domain-Evolution.md",
+      "page": "V1 to V2 Domain Evolution",
+      "primary_issue": "206",
+      "slug": "V1-to-V2-Domain-Evolution"
+    },
+    {
+      "file": "V1-to-V2-Evidence-and-Provenance.md",
+      "page": "V1 to V2 Evidence and Provenance",
+      "primary_issue": "206",
+      "slug": "V1-to-V2-Evidence-and-Provenance"
+    },
+    {
+      "file": "Continuity-Refinement-and-Novelty.md",
+      "page": "Continuity Refinement and Novelty",
+      "primary_issue": "206",
+      "slug": "Continuity-Refinement-and-Novelty"
+    },
+    {
+      "file": "Cross-Version-Comparison-Limits.md",
+      "page": "Cross-Version Comparison Limits",
+      "primary_issue": "206",
+      "slug": "Cross-Version-Comparison-Limits"
+    },
+    {
+      "file": "Evaluation-and-Assurance.md",
+      "page": "Evaluation and Assurance",
+      "primary_issue": "207",
+      "slug": "Evaluation-and-Assurance"
+    },
+    {
+      "file": "V1-Evaluation-Index.md",
+      "page": "V1 Evaluation Index",
+      "primary_issue": "207",
+      "slug": "V1-Evaluation-Index"
+    },
+    {
+      "file": "Gate-and-Claim-Dispositions.md",
+      "page": "Gate and Claim Dispositions",
+      "primary_issue": "207",
+      "slug": "Gate-and-Claim-Dispositions"
+    },
+    {
+      "file": "Reproducibility-Guide.md",
+      "page": "Reproducibility Guide",
+      "primary_issue": "207",
+      "slug": "Reproducibility-Guide"
+    },
+    {
+      "file": "Glossary.md",
+      "page": "Glossary",
+      "primary_issue": "208",
+      "slug": "Glossary"
+    },
+    {
+      "file": "Acronyms.md",
+      "page": "Acronyms",
+      "primary_issue": "208",
+      "slug": "Acronyms"
+    },
+    {
+      "file": "Concept-Index.md",
+      "page": "Concept Index",
+      "primary_issue": "208",
+      "slug": "Concept-Index"
+    },
+    {
+      "file": "Relation-Index.md",
+      "page": "Relation Index",
+      "primary_issue": "208",
+      "slug": "Relation-Index"
+    },
+    {
+      "file": "Domain-and-Module-Index.md",
+      "page": "Domain and Module Index",
+      "primary_issue": "208",
+      "slug": "Domain-and-Module-Index"
+    },
+    {
+      "file": "Dataset-and-Source-Index.md",
+      "page": "Dataset and Source Index",
+      "primary_issue": "208",
+      "slug": "Dataset-and-Source-Index"
+    },
+    {
+      "file": "Evaluation-Artifact-Index.md",
+      "page": "Evaluation Artifact Index",
+      "primary_issue": "208",
+      "slug": "Evaluation-Artifact-Index"
+    },
+    {
+      "file": "Repository-Artifact-Index.md",
+      "page": "Repository Artifact Index",
+      "primary_issue": "208",
+      "slug": "Repository-Artifact-Index"
+    },
+    {
+      "file": "Publications.md",
+      "page": "Publications",
+      "primary_issue": "208",
+      "slug": "Publications"
+    },
+    {
+      "file": "Citation-and-Reuse.md",
+      "page": "Citation and Reuse",
+      "primary_issue": "208",
+      "slug": "Citation-and-Reuse"
+    },
+    {
+      "file": "Version-and-Release-Index.md",
+      "page": "Version and Release Index",
+      "primary_issue": "208",
+      "slug": "Version-and-Release-Index"
+    },
+    {
+      "file": "Wiki-QA-and-Coverage.md",
+      "page": "Wiki QA and Coverage",
+      "primary_issue": "216",
+      "slug": "Wiki-QA-and-Coverage"
+    },
+    {
+      "file": "Scope-and-Research-Boundaries.md",
+      "page": "Scope and Research Boundaries",
+      "primary_issue": "204",
+      "slug": "Scope-and-Research-Boundaries"
+    },
+    {
+      "file": "Applications-and-Boundaries.md",
+      "page": "Applications and Boundaries",
+      "primary_issue": "205",
+      "slug": "Applications-and-Boundaries"
+    }
+  ],
+  "schema_version": 1,
+  "source_commit": "d8251c9adb0b485b811e03269f19d18963ccf473",
+  "source_repository": "ArazSaieArasi3/CM-PharmE"
+}
