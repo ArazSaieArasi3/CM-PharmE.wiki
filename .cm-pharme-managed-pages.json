@@ -16,6 +16,7 @@
     "Data-and-Database-Guide.md",
     "Dataset-and-Source-Index.md",
     "Documentation-History-and-Governance.md",
+    "Documentation-Profiles.md",
     "Domain-and-Module-Index.md",
     "Evaluation-Artifact-Index.md",
     "Evaluation-and-Assurance.md",
@@ -70,7 +71,7 @@
     "Wiki-Versioning-and-Lifecycle.md",
     "_Sidebar.md"
   ],
-  "managed_page_count": 65,
+  "managed_page_count": 66,
   "pages": [
     {
       "file": "Home.md",
@@ -461,9 +462,15 @@
       "page": "Documentation History and Governance",
       "primary_issue": "230",
       "slug": "Documentation-History-and-Governance"
+    },
+    {
+      "file": "Documentation-Profiles.md",
+      "page": "Documentation Profiles",
+      "primary_issue": "242",
+      "slug": "Documentation-Profiles"
     }
   ],
   "schema_version": 1,
-  "source_commit": "d4e388c3d4bc168983ae3e44b34c323e61b4536a",
+  "source_commit": "edd82d03a892d2c64c1778f930a6657fd10539f6",
   "source_repository": "ArazSaieArasi3/CM-PharmE"
 }
