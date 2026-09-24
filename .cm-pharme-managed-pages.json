@@ -36,6 +36,7 @@
     "Repository-and-Branch-Policy.md",
     "Reproducibility-Guide.md",
     "Research-Guide.md",
+    "Research-Process-and-Evolution-Diagrams.md",
     "Scope-and-Research-Boundaries.md",
     "V1-Concepts.md",
     "V1-Conceptual-Model.md",
@@ -72,7 +73,7 @@
     "Wiki-Versioning-and-Lifecycle.md",
     "_Sidebar.md"
   ],
-  "managed_page_count": 67,
+  "managed_page_count": 68,
   "pages": [
     {
       "file": "Home.md",
@@ -475,9 +476,15 @@
       "page": "Diagram Standards and Inventory",
       "primary_issue": "232",
       "slug": "Diagram-Standards-and-Inventory"
+    },
+    {
+      "file": "Research-Process-and-Evolution-Diagrams.md",
+      "page": "Research Process and Evolution Diagrams",
+      "primary_issue": "233",
+      "slug": "Research-Process-and-Evolution-Diagrams"
     }
   ],
   "schema_version": 1,
-  "source_commit": "81e7c6b82232ae5d651278d0693cddac1963e192",
+  "source_commit": "1de00f0a88e6e29f1c497267d09160f51a99a598",
   "source_repository": "ArazSaieArasi3/CM-PharmE"
 }
