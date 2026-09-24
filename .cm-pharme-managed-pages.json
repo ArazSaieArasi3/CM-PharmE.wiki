@@ -54,15 +54,177 @@
     "V1-to-V2-Evidence-and-Provenance.md",
     "V1-to-V2-Relation-Migration.md",
     "V1-to-V2-Research-Evolution.md",
+    "V2-Concept-C001-Organization.md",
+    "V2-Concept-C002-Ecosystem-Participant.md",
+    "V2-Concept-C003-Regulatory-Authority.md",
+    "V2-Concept-C004-Manufacturer.md",
+    "V2-Concept-C005-Importer.md",
+    "V2-Concept-C006-Product-Responsible-Organization.md",
+    "V2-Concept-C007-Wholesale-Distributor.md",
+    "V2-Concept-C008-Third-Party-Logistics-Provider.md",
+    "V2-Concept-C009-Facility.md",
+    "V2-Concept-C010-Manufacturing-Site.md",
+    "V2-Concept-C011-Distribution-Site.md",
+    "V2-Concept-C012-Facility-Operation.md",
+    "V2-Concept-C013-Establishment-Registration.md",
+    "V2-Concept-C014-Regulatory-Authorization.md",
+    "V2-Concept-C015-Regulatory-Jurisdiction.md",
+    "V2-Concept-C016-Medicinal-Product.md",
+    "V2-Concept-C017-Pharmaceutical-Substance.md",
+    "V2-Concept-C018-Medicinal-Product-Presentation.md",
+    "V2-Concept-C019-Dosage-Form-Specification.md",
+    "V2-Concept-C020-Strength.md",
+    "V2-Concept-C021-Package-Configuration.md",
+    "V2-Concept-C022-Product-Classification-Scheme.md",
+    "V2-Concept-C023-Classification-Entry.md",
+    "V2-Concept-C024-Product-Classification-Assignment.md",
+    "V2-Concept-C025-Market-Listing.md",
+    "V2-Concept-C026-Manufacturing-Activity.md",
+    "V2-Concept-C027-Pharmaceutical-Logistics-Activity.md",
+    "V2-Concept-C028-Medicine-Shortage-Situation.md",
+    "V2-Concept-C029-Supply-Capacity.md",
+    "V2-Concept-C030-Availability-Observation-Result.md",
+    "V2-Concept-C031-Demand-Observation-Result.md",
+    "V2-Concept-C032-Supply-Capacity-Observation-Result.md",
+    "V2-Concept-C033-Geographic-Feature.md",
+    "V2-Concept-C034-Administrative-Region.md",
+    "V2-Concept-C035-Country.md",
+    "V2-Concept-C036-Geospatial-Position.md",
+    "V2-Concept-C037-Address.md",
+    "V2-Concept-C038-Time-Interval.md",
+    "V2-Concept-C039-Reporting-Period.md",
+    "V2-Concept-C040-Data-Source.md",
+    "V2-Concept-C041-Dataset.md",
+    "V2-Concept-C042-Dataset-Release.md",
+    "V2-Concept-C043-Source-Record.md",
+    "V2-Concept-C044-Assertion.md",
+    "V2-Concept-C045-Observation-Activity.md",
+    "V2-Concept-C046-Observation-Result.md",
+    "V2-Concept-C047-Measure-Value.md",
+    "V2-Concept-C048-Evidence-Item.md",
+    "V2-Concept-C049-Evidence-Support.md",
+    "V2-Concept-C050-Mapping-Assertion.md",
+    "V2-Concept-C051-Provenance-Activity.md",
+    "V2-Concept-C052-Data-Quality-Finding.md",
+    "V2-Concept-C053-Identifier-Value.md",
+    "V2-Concept-C054-Identifier-Scheme.md",
+    "V2-Concept-C055-Identifier-Assignment.md",
+    "V2-Concept-C056-Entity-Match-Assertion.md",
+    "V2-Concept-C057-Match-Confidence.md",
+    "V2-Concept-C058-Regulatory-Requirement.md",
+    "V2-Concept-C059-Regulatory-Oversight.md",
+    "V2-Concept-C060-Contextual-Medicine-Classification-Assignment.md",
+    "V2-Concept-C061-Essential-Medicine-Classification-Assignment.md",
+    "V2-Concept-C062-Critical-Medicine-Classification-Assignment.md",
+    "V2-Concept-C063-Alternative-Medicinal-Product.md",
+    "V2-Concept-C064-Alternative-Medicinal-Product-Assignment.md",
+    "V2-Concept-C065-Supply-Dependency.md",
+    "V2-Concept-C066-Disruption-Event.md",
+    "V2-Concept-C067-Inventory-Observation-Result.md",
+    "V2-Concept-C068-Procurement-Activity.md",
+    "V2-Concept-C069-Lead-Time-Observation-Result.md",
+    "V2-Concept-C070-Stockout-Situation.md",
+    "V2-Concept-C071-Healthcare-Financing-Organization.md",
+    "V2-Concept-C072-Reimbursement-and-Utilization-Observation-Result.md",
+    "V2-Concept-C073-Diagnosis-Classification-Reference.md",
+    "V2-Concept-C074-Asset-at-Risk.md",
+    "V2-Concept-C075-Risk-Assessment-Activity.md",
+    "V2-Concept-C076-Vulnerability.md",
+    "V2-Concept-C077-Risk-Treatment-Plan.md",
+    "V2-Concept-C078-Risk-Treatment-Activity.md",
+    "V2-Concept-C079-Pharmacovigilance-Requirement.md",
+    "V2-Concept-C080-Adverse-Event-Reporting-Activity.md",
+    "V2-Concept-C081-Post-Market-Surveillance-Activity.md",
+    "V2-Concept-C082-Business-Architecture-View.md",
+    "V2-Concept-C083-Enterprise-Capability.md",
+    "V2-Concept-C084-Strategic-Partnership-Agreement.md",
+    "V2-Concept-C085-Service-Offering-Specification.md",
+    "V2-Concept-C086-Digital-System-Component.md",
+    "V2-Concept-C087-Clinical-Care-Participant.md",
     "V2-Concept-and-Relation-Discovery.md",
     "V2-Data-Infrastructure.md",
     "V2-Dataset-Landscape-and-Provenance.md",
+    "V2-Datatype-Property-identifierLexicalValue.md",
+    "V2-Datatype-Property-measureNumericValue.md",
+    "V2-Datatype-Property-measureUnitLabel.md",
+    "V2-Datatype-Property-validFrom.md",
+    "V2-Datatype-Property-validTo.md",
     "V2-Evaluation-E1-E13.md",
     "V2-Formal-Ontology-and-SHACL.md",
     "V2-Human-Ontology-Review.md",
     "V2-Limitations-and-Deferred-Work.md",
     "V2-Manuscript-and-Claim-Traceability.md",
+    "V2-Module-01-Ecosystem-Organization.md",
+    "V2-Module-02-Facility-Operations.md",
+    "V2-Module-03-Regulatory-Governance.md",
+    "V2-Module-04-Pharmaceutical-Product.md",
+    "V2-Module-05-Supply-Operations.md",
+    "V2-Module-06-Ecosystem-Observation.md",
+    "V2-Module-07-Spatiotemporal-Context.md",
+    "V2-Module-08-Evidence-Traceability.md",
+    "V2-Module-09-Entity-Identity.md",
+    "V2-Module-10-Regulatory-Policy.md",
+    "V2-Module-11-Supply-Resilience.md",
+    "V2-Module-12-Market-Access.md",
+    "V2-Module-13-Risk-Management.md",
+    "V2-Module-14-Pharmacovigilance.md",
+    "V2-Module-15-Business-Architecture.md",
+    "V2-Module-16-Digital-Systems.md",
+    "V2-Module-17-Clinical-Care.md",
+    "V2-Object-Property-alternativeForProduct.md",
+    "V2-Object-Property-alternativeProduct.md",
+    "V2-Object-Property-authorizationAuthority.md",
+    "V2-Object-Property-authorizationJurisdiction.md",
+    "V2-Object-Property-authorizationParty.md",
+    "V2-Object-Property-baViewRepresents.md",
+    "V2-Object-Property-capacityBearer.md",
+    "V2-Object-Property-classificationEntity.md",
+    "V2-Object-Property-classificationEntry.md",
+    "V2-Object-Property-containsSourceRecord.md",
+    "V2-Object-Property-contextClassificationEntry.md",
+    "V2-Object-Property-contextClassificationJurisdiction.md",
+    "V2-Object-Property-contextClassificationProduct.md",
+    "V2-Object-Property-dependencyDependent.md",
+    "V2-Object-Property-dependencyProvider.md",
+    "V2-Object-Property-disruptionAffects.md",
+    "V2-Object-Property-entryInScheme.md",
+    "V2-Object-Property-evidenceAssertion.md",
+    "V2-Object-Property-evidenceRecord.md",
+    "V2-Object-Property-generatedAssertion.md",
+    "V2-Object-Property-hasActiveSubstance.md",
+    "V2-Object-Property-hasDatasetRelease.md",
+    "V2-Object-Property-hasDosageForm.md",
+    "V2-Object-Property-hasMatchConfidence.md",
+    "V2-Object-Property-hasPackageConfiguration.md",
+    "V2-Object-Property-hasStrength.md",
+    "V2-Object-Property-identifierEntity.md",
+    "V2-Object-Property-identifierScheme.md",
+    "V2-Object-Property-listingJurisdiction.md",
+    "V2-Object-Property-listingPresentation.md",
+    "V2-Object-Property-listingResponsibleOrganization.md",
+    "V2-Object-Property-locatedIn.md",
+    "V2-Object-Property-maintainsDataset.md",
+    "V2-Object-Property-matchObject.md",
+    "V2-Object-Property-matchSubject.md",
+    "V2-Object-Property-observationResultAbout.md",
+    "V2-Object-Property-operates.md",
+    "V2-Object-Property-operationFacility.md",
+    "V2-Object-Property-operationOrganization.md",
+    "V2-Object-Property-presentationOf.md",
+    "V2-Object-Property-producesObservationResult.md",
+    "V2-Object-Property-registrationAuthority.md",
+    "V2-Object-Property-registrationEntity.md",
+    "V2-Object-Property-registrationJurisdiction.md",
+    "V2-Object-Property-riskAssessmentConcerns.md",
+    "V2-Object-Property-riskTreatmentAddresses.md",
+    "V2-Object-Property-shortageJurisdiction.md",
+    "V2-Object-Property-shortagePresentation.md",
+    "V2-Object-Property-shortageProduct.md",
+    "V2-Object-Property-usedSourceArtifact.md",
+    "V2-Object-Property-withinCountry.md",
+    "V2-Object-Property-withinRegion.md",
     "V2-Observatory-and-Demonstrators.md",
+    "V2-Ontology-Reference.md",
     "V2-Reproducibility-and-Release-Plan.md",
     "V2-Research-Program-and-Gates.md",
     "V2-UFO-and-OntoUML-Architecture.md",
@@ -73,7 +235,7 @@
     "Wiki-Versioning-and-Lifecycle.md",
     "_Sidebar.md"
   ],
-  "managed_page_count": 68,
+  "managed_page_count": 230,
   "pages": [
     {
       "file": "Home.md",
@@ -482,9 +644,981 @@
       "page": "Research Process and Evolution Diagrams",
       "primary_issue": "233",
       "slug": "Research-Process-and-Evolution-Diagrams"
+    },
+    {
+      "file": "V2-Module-01-Ecosystem-Organization.md",
+      "page": "V2 Module 01 Ecosystem Organization",
+      "primary_issue": "234",
+      "slug": "V2-Module-01-Ecosystem-Organization"
+    },
+    {
+      "file": "V2-Module-02-Facility-Operations.md",
+      "page": "V2 Module 02 Facility Operations",
+      "primary_issue": "234",
+      "slug": "V2-Module-02-Facility-Operations"
+    },
+    {
+      "file": "V2-Module-03-Regulatory-Governance.md",
+      "page": "V2 Module 03 Regulatory Governance",
+      "primary_issue": "234",
+      "slug": "V2-Module-03-Regulatory-Governance"
+    },
+    {
+      "file": "V2-Module-04-Pharmaceutical-Product.md",
+      "page": "V2 Module 04 Pharmaceutical Product",
+      "primary_issue": "234",
+      "slug": "V2-Module-04-Pharmaceutical-Product"
+    },
+    {
+      "file": "V2-Module-05-Supply-Operations.md",
+      "page": "V2 Module 05 Supply Operations",
+      "primary_issue": "234",
+      "slug": "V2-Module-05-Supply-Operations"
+    },
+    {
+      "file": "V2-Module-06-Ecosystem-Observation.md",
+      "page": "V2 Module 06 Ecosystem Observation",
+      "primary_issue": "234",
+      "slug": "V2-Module-06-Ecosystem-Observation"
+    },
+    {
+      "file": "V2-Module-07-Spatiotemporal-Context.md",
+      "page": "V2 Module 07 Spatiotemporal Context",
+      "primary_issue": "234",
+      "slug": "V2-Module-07-Spatiotemporal-Context"
+    },
+    {
+      "file": "V2-Module-08-Evidence-Traceability.md",
+      "page": "V2 Module 08 Evidence Traceability",
+      "primary_issue": "234",
+      "slug": "V2-Module-08-Evidence-Traceability"
+    },
+    {
+      "file": "V2-Module-09-Entity-Identity.md",
+      "page": "V2 Module 09 Entity Identity",
+      "primary_issue": "234",
+      "slug": "V2-Module-09-Entity-Identity"
+    },
+    {
+      "file": "V2-Module-10-Regulatory-Policy.md",
+      "page": "V2 Module 10 Regulatory Policy",
+      "primary_issue": "234",
+      "slug": "V2-Module-10-Regulatory-Policy"
+    },
+    {
+      "file": "V2-Module-11-Supply-Resilience.md",
+      "page": "V2 Module 11 Supply Resilience",
+      "primary_issue": "234",
+      "slug": "V2-Module-11-Supply-Resilience"
+    },
+    {
+      "file": "V2-Module-12-Market-Access.md",
+      "page": "V2 Module 12 Market Access",
+      "primary_issue": "234",
+      "slug": "V2-Module-12-Market-Access"
+    },
+    {
+      "file": "V2-Module-13-Risk-Management.md",
+      "page": "V2 Module 13 Risk Management",
+      "primary_issue": "234",
+      "slug": "V2-Module-13-Risk-Management"
+    },
+    {
+      "file": "V2-Module-14-Pharmacovigilance.md",
+      "page": "V2 Module 14 Pharmacovigilance",
+      "primary_issue": "234",
+      "slug": "V2-Module-14-Pharmacovigilance"
+    },
+    {
+      "file": "V2-Module-15-Business-Architecture.md",
+      "page": "V2 Module 15 Business Architecture",
+      "primary_issue": "234",
+      "slug": "V2-Module-15-Business-Architecture"
+    },
+    {
+      "file": "V2-Module-16-Digital-Systems.md",
+      "page": "V2 Module 16 Digital Systems",
+      "primary_issue": "234",
+      "slug": "V2-Module-16-Digital-Systems"
+    },
+    {
+      "file": "V2-Module-17-Clinical-Care.md",
+      "page": "V2 Module 17 Clinical Care",
+      "primary_issue": "234",
+      "slug": "V2-Module-17-Clinical-Care"
+    },
+    {
+      "file": "V2-Concept-C001-Organization.md",
+      "page": "V2 Concept C001 Organization",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C001-Organization"
+    },
+    {
+      "file": "V2-Concept-C002-Ecosystem-Participant.md",
+      "page": "V2 Concept C002 Ecosystem Participant",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C002-Ecosystem-Participant"
+    },
+    {
+      "file": "V2-Concept-C003-Regulatory-Authority.md",
+      "page": "V2 Concept C003 Regulatory Authority",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C003-Regulatory-Authority"
+    },
+    {
+      "file": "V2-Concept-C004-Manufacturer.md",
+      "page": "V2 Concept C004 Manufacturer",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C004-Manufacturer"
+    },
+    {
+      "file": "V2-Concept-C005-Importer.md",
+      "page": "V2 Concept C005 Importer",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C005-Importer"
+    },
+    {
+      "file": "V2-Concept-C006-Product-Responsible-Organization.md",
+      "page": "V2 Concept C006 Product Responsible Organization",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C006-Product-Responsible-Organization"
+    },
+    {
+      "file": "V2-Concept-C007-Wholesale-Distributor.md",
+      "page": "V2 Concept C007 Wholesale Distributor",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C007-Wholesale-Distributor"
+    },
+    {
+      "file": "V2-Concept-C008-Third-Party-Logistics-Provider.md",
+      "page": "V2 Concept C008 Third-Party Logistics Provider",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C008-Third-Party-Logistics-Provider"
+    },
+    {
+      "file": "V2-Concept-C009-Facility.md",
+      "page": "V2 Concept C009 Facility",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C009-Facility"
+    },
+    {
+      "file": "V2-Concept-C010-Manufacturing-Site.md",
+      "page": "V2 Concept C010 Manufacturing Site",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C010-Manufacturing-Site"
+    },
+    {
+      "file": "V2-Concept-C011-Distribution-Site.md",
+      "page": "V2 Concept C011 Distribution Site",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C011-Distribution-Site"
+    },
+    {
+      "file": "V2-Concept-C012-Facility-Operation.md",
+      "page": "V2 Concept C012 Facility Operation",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C012-Facility-Operation"
+    },
+    {
+      "file": "V2-Concept-C013-Establishment-Registration.md",
+      "page": "V2 Concept C013 Establishment Registration",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C013-Establishment-Registration"
+    },
+    {
+      "file": "V2-Concept-C014-Regulatory-Authorization.md",
+      "page": "V2 Concept C014 Regulatory Authorization",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C014-Regulatory-Authorization"
+    },
+    {
+      "file": "V2-Concept-C015-Regulatory-Jurisdiction.md",
+      "page": "V2 Concept C015 Regulatory Jurisdiction",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C015-Regulatory-Jurisdiction"
+    },
+    {
+      "file": "V2-Concept-C016-Medicinal-Product.md",
+      "page": "V2 Concept C016 Medicinal Product",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C016-Medicinal-Product"
+    },
+    {
+      "file": "V2-Concept-C017-Pharmaceutical-Substance.md",
+      "page": "V2 Concept C017 Pharmaceutical Substance",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C017-Pharmaceutical-Substance"
+    },
+    {
+      "file": "V2-Concept-C018-Medicinal-Product-Presentation.md",
+      "page": "V2 Concept C018 Medicinal Product Presentation",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C018-Medicinal-Product-Presentation"
+    },
+    {
+      "file": "V2-Concept-C019-Dosage-Form-Specification.md",
+      "page": "V2 Concept C019 Dosage Form Specification",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C019-Dosage-Form-Specification"
+    },
+    {
+      "file": "V2-Concept-C020-Strength.md",
+      "page": "V2 Concept C020 Strength",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C020-Strength"
+    },
+    {
+      "file": "V2-Concept-C021-Package-Configuration.md",
+      "page": "V2 Concept C021 Package Configuration",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C021-Package-Configuration"
+    },
+    {
+      "file": "V2-Concept-C022-Product-Classification-Scheme.md",
+      "page": "V2 Concept C022 Product Classification Scheme",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C022-Product-Classification-Scheme"
+    },
+    {
+      "file": "V2-Concept-C023-Classification-Entry.md",
+      "page": "V2 Concept C023 Classification Entry",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C023-Classification-Entry"
+    },
+    {
+      "file": "V2-Concept-C024-Product-Classification-Assignment.md",
+      "page": "V2 Concept C024 Product Classification Assignment",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C024-Product-Classification-Assignment"
+    },
+    {
+      "file": "V2-Concept-C025-Market-Listing.md",
+      "page": "V2 Concept C025 Market Listing",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C025-Market-Listing"
+    },
+    {
+      "file": "V2-Concept-C026-Manufacturing-Activity.md",
+      "page": "V2 Concept C026 Manufacturing Activity",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C026-Manufacturing-Activity"
+    },
+    {
+      "file": "V2-Concept-C027-Pharmaceutical-Logistics-Activity.md",
+      "page": "V2 Concept C027 Pharmaceutical Logistics Activity",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C027-Pharmaceutical-Logistics-Activity"
+    },
+    {
+      "file": "V2-Concept-C028-Medicine-Shortage-Situation.md",
+      "page": "V2 Concept C028 Medicine Shortage Situation",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C028-Medicine-Shortage-Situation"
+    },
+    {
+      "file": "V2-Concept-C029-Supply-Capacity.md",
+      "page": "V2 Concept C029 Supply Capacity",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C029-Supply-Capacity"
+    },
+    {
+      "file": "V2-Concept-C030-Availability-Observation-Result.md",
+      "page": "V2 Concept C030 Availability Observation Result",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C030-Availability-Observation-Result"
+    },
+    {
+      "file": "V2-Concept-C031-Demand-Observation-Result.md",
+      "page": "V2 Concept C031 Demand Observation Result",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C031-Demand-Observation-Result"
+    },
+    {
+      "file": "V2-Concept-C032-Supply-Capacity-Observation-Result.md",
+      "page": "V2 Concept C032 Supply Capacity Observation Result",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C032-Supply-Capacity-Observation-Result"
+    },
+    {
+      "file": "V2-Concept-C033-Geographic-Feature.md",
+      "page": "V2 Concept C033 Geographic Feature",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C033-Geographic-Feature"
+    },
+    {
+      "file": "V2-Concept-C034-Administrative-Region.md",
+      "page": "V2 Concept C034 Administrative Region",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C034-Administrative-Region"
+    },
+    {
+      "file": "V2-Concept-C035-Country.md",
+      "page": "V2 Concept C035 Country",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C035-Country"
+    },
+    {
+      "file": "V2-Concept-C036-Geospatial-Position.md",
+      "page": "V2 Concept C036 Geospatial Position",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C036-Geospatial-Position"
+    },
+    {
+      "file": "V2-Concept-C037-Address.md",
+      "page": "V2 Concept C037 Address",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C037-Address"
+    },
+    {
+      "file": "V2-Concept-C038-Time-Interval.md",
+      "page": "V2 Concept C038 Time Interval",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C038-Time-Interval"
+    },
+    {
+      "file": "V2-Concept-C039-Reporting-Period.md",
+      "page": "V2 Concept C039 Reporting Period",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C039-Reporting-Period"
+    },
+    {
+      "file": "V2-Concept-C040-Data-Source.md",
+      "page": "V2 Concept C040 Data Source",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C040-Data-Source"
+    },
+    {
+      "file": "V2-Concept-C041-Dataset.md",
+      "page": "V2 Concept C041 Dataset",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C041-Dataset"
+    },
+    {
+      "file": "V2-Concept-C042-Dataset-Release.md",
+      "page": "V2 Concept C042 Dataset Release",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C042-Dataset-Release"
+    },
+    {
+      "file": "V2-Concept-C043-Source-Record.md",
+      "page": "V2 Concept C043 Source Record",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C043-Source-Record"
+    },
+    {
+      "file": "V2-Concept-C044-Assertion.md",
+      "page": "V2 Concept C044 Assertion",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C044-Assertion"
+    },
+    {
+      "file": "V2-Concept-C045-Observation-Activity.md",
+      "page": "V2 Concept C045 Observation Activity",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C045-Observation-Activity"
+    },
+    {
+      "file": "V2-Concept-C046-Observation-Result.md",
+      "page": "V2 Concept C046 Observation Result",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C046-Observation-Result"
+    },
+    {
+      "file": "V2-Concept-C047-Measure-Value.md",
+      "page": "V2 Concept C047 Measure Value",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C047-Measure-Value"
+    },
+    {
+      "file": "V2-Concept-C048-Evidence-Item.md",
+      "page": "V2 Concept C048 Evidence Item",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C048-Evidence-Item"
+    },
+    {
+      "file": "V2-Concept-C049-Evidence-Support.md",
+      "page": "V2 Concept C049 Evidence Support",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C049-Evidence-Support"
+    },
+    {
+      "file": "V2-Concept-C050-Mapping-Assertion.md",
+      "page": "V2 Concept C050 Mapping Assertion",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C050-Mapping-Assertion"
+    },
+    {
+      "file": "V2-Concept-C051-Provenance-Activity.md",
+      "page": "V2 Concept C051 Provenance Activity",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C051-Provenance-Activity"
+    },
+    {
+      "file": "V2-Concept-C052-Data-Quality-Finding.md",
+      "page": "V2 Concept C052 Data Quality Finding",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C052-Data-Quality-Finding"
+    },
+    {
+      "file": "V2-Concept-C053-Identifier-Value.md",
+      "page": "V2 Concept C053 Identifier Value",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C053-Identifier-Value"
+    },
+    {
+      "file": "V2-Concept-C054-Identifier-Scheme.md",
+      "page": "V2 Concept C054 Identifier Scheme",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C054-Identifier-Scheme"
+    },
+    {
+      "file": "V2-Concept-C055-Identifier-Assignment.md",
+      "page": "V2 Concept C055 Identifier Assignment",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C055-Identifier-Assignment"
+    },
+    {
+      "file": "V2-Concept-C056-Entity-Match-Assertion.md",
+      "page": "V2 Concept C056 Entity Match Assertion",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C056-Entity-Match-Assertion"
+    },
+    {
+      "file": "V2-Concept-C057-Match-Confidence.md",
+      "page": "V2 Concept C057 Match Confidence",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C057-Match-Confidence"
+    },
+    {
+      "file": "V2-Concept-C058-Regulatory-Requirement.md",
+      "page": "V2 Concept C058 Regulatory Requirement",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C058-Regulatory-Requirement"
+    },
+    {
+      "file": "V2-Concept-C059-Regulatory-Oversight.md",
+      "page": "V2 Concept C059 Regulatory Oversight",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C059-Regulatory-Oversight"
+    },
+    {
+      "file": "V2-Concept-C060-Contextual-Medicine-Classification-Assignment.md",
+      "page": "V2 Concept C060 Contextual Medicine Classification Assignment",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C060-Contextual-Medicine-Classification-Assignment"
+    },
+    {
+      "file": "V2-Concept-C061-Essential-Medicine-Classification-Assignment.md",
+      "page": "V2 Concept C061 Essential Medicine Classification Assignment",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C061-Essential-Medicine-Classification-Assignment"
+    },
+    {
+      "file": "V2-Concept-C062-Critical-Medicine-Classification-Assignment.md",
+      "page": "V2 Concept C062 Critical Medicine Classification Assignment",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C062-Critical-Medicine-Classification-Assignment"
+    },
+    {
+      "file": "V2-Concept-C063-Alternative-Medicinal-Product.md",
+      "page": "V2 Concept C063 Alternative Medicinal Product",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C063-Alternative-Medicinal-Product"
+    },
+    {
+      "file": "V2-Concept-C064-Alternative-Medicinal-Product-Assignment.md",
+      "page": "V2 Concept C064 Alternative Medicinal Product Assignment",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C064-Alternative-Medicinal-Product-Assignment"
+    },
+    {
+      "file": "V2-Concept-C065-Supply-Dependency.md",
+      "page": "V2 Concept C065 Supply Dependency",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C065-Supply-Dependency"
+    },
+    {
+      "file": "V2-Concept-C066-Disruption-Event.md",
+      "page": "V2 Concept C066 Disruption Event",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C066-Disruption-Event"
+    },
+    {
+      "file": "V2-Concept-C067-Inventory-Observation-Result.md",
+      "page": "V2 Concept C067 Inventory Observation Result",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C067-Inventory-Observation-Result"
+    },
+    {
+      "file": "V2-Concept-C068-Procurement-Activity.md",
+      "page": "V2 Concept C068 Procurement Activity",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C068-Procurement-Activity"
+    },
+    {
+      "file": "V2-Concept-C069-Lead-Time-Observation-Result.md",
+      "page": "V2 Concept C069 Lead Time Observation Result",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C069-Lead-Time-Observation-Result"
+    },
+    {
+      "file": "V2-Concept-C070-Stockout-Situation.md",
+      "page": "V2 Concept C070 Stockout Situation",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C070-Stockout-Situation"
+    },
+    {
+      "file": "V2-Concept-C071-Healthcare-Financing-Organization.md",
+      "page": "V2 Concept C071 Healthcare Financing Organization",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C071-Healthcare-Financing-Organization"
+    },
+    {
+      "file": "V2-Concept-C072-Reimbursement-and-Utilization-Observation-Result.md",
+      "page": "V2 Concept C072 Reimbursement and Utilization Observation Result",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C072-Reimbursement-and-Utilization-Observation-Result"
+    },
+    {
+      "file": "V2-Concept-C073-Diagnosis-Classification-Reference.md",
+      "page": "V2 Concept C073 Diagnosis Classification Reference",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C073-Diagnosis-Classification-Reference"
+    },
+    {
+      "file": "V2-Concept-C074-Asset-at-Risk.md",
+      "page": "V2 Concept C074 Asset at Risk",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C074-Asset-at-Risk"
+    },
+    {
+      "file": "V2-Concept-C075-Risk-Assessment-Activity.md",
+      "page": "V2 Concept C075 Risk Assessment Activity",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C075-Risk-Assessment-Activity"
+    },
+    {
+      "file": "V2-Concept-C076-Vulnerability.md",
+      "page": "V2 Concept C076 Vulnerability",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C076-Vulnerability"
+    },
+    {
+      "file": "V2-Concept-C077-Risk-Treatment-Plan.md",
+      "page": "V2 Concept C077 Risk Treatment Plan",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C077-Risk-Treatment-Plan"
+    },
+    {
+      "file": "V2-Concept-C078-Risk-Treatment-Activity.md",
+      "page": "V2 Concept C078 Risk Treatment Activity",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C078-Risk-Treatment-Activity"
+    },
+    {
+      "file": "V2-Concept-C079-Pharmacovigilance-Requirement.md",
+      "page": "V2 Concept C079 Pharmacovigilance Requirement",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C079-Pharmacovigilance-Requirement"
+    },
+    {
+      "file": "V2-Concept-C080-Adverse-Event-Reporting-Activity.md",
+      "page": "V2 Concept C080 Adverse Event Reporting Activity",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C080-Adverse-Event-Reporting-Activity"
+    },
+    {
+      "file": "V2-Concept-C081-Post-Market-Surveillance-Activity.md",
+      "page": "V2 Concept C081 Post-Market Surveillance Activity",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C081-Post-Market-Surveillance-Activity"
+    },
+    {
+      "file": "V2-Concept-C082-Business-Architecture-View.md",
+      "page": "V2 Concept C082 Business Architecture View",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C082-Business-Architecture-View"
+    },
+    {
+      "file": "V2-Concept-C083-Enterprise-Capability.md",
+      "page": "V2 Concept C083 Enterprise Capability",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C083-Enterprise-Capability"
+    },
+    {
+      "file": "V2-Concept-C084-Strategic-Partnership-Agreement.md",
+      "page": "V2 Concept C084 Strategic Partnership Agreement",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C084-Strategic-Partnership-Agreement"
+    },
+    {
+      "file": "V2-Concept-C085-Service-Offering-Specification.md",
+      "page": "V2 Concept C085 Service Offering Specification",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C085-Service-Offering-Specification"
+    },
+    {
+      "file": "V2-Concept-C086-Digital-System-Component.md",
+      "page": "V2 Concept C086 Digital System Component",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C086-Digital-System-Component"
+    },
+    {
+      "file": "V2-Concept-C087-Clinical-Care-Participant.md",
+      "page": "V2 Concept C087 Clinical Care Participant",
+      "primary_issue": "234",
+      "slug": "V2-Concept-C087-Clinical-Care-Participant"
+    },
+    {
+      "file": "V2-Object-Property-alternativeForProduct.md",
+      "page": "V2 Object Property alternativeForProduct",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-alternativeForProduct"
+    },
+    {
+      "file": "V2-Object-Property-alternativeProduct.md",
+      "page": "V2 Object Property alternativeProduct",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-alternativeProduct"
+    },
+    {
+      "file": "V2-Object-Property-authorizationAuthority.md",
+      "page": "V2 Object Property authorizationAuthority",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-authorizationAuthority"
+    },
+    {
+      "file": "V2-Object-Property-authorizationJurisdiction.md",
+      "page": "V2 Object Property authorizationJurisdiction",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-authorizationJurisdiction"
+    },
+    {
+      "file": "V2-Object-Property-authorizationParty.md",
+      "page": "V2 Object Property authorizationParty",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-authorizationParty"
+    },
+    {
+      "file": "V2-Object-Property-baViewRepresents.md",
+      "page": "V2 Object Property baViewRepresents",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-baViewRepresents"
+    },
+    {
+      "file": "V2-Object-Property-capacityBearer.md",
+      "page": "V2 Object Property capacityBearer",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-capacityBearer"
+    },
+    {
+      "file": "V2-Object-Property-classificationEntity.md",
+      "page": "V2 Object Property classificationEntity",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-classificationEntity"
+    },
+    {
+      "file": "V2-Object-Property-classificationEntry.md",
+      "page": "V2 Object Property classificationEntry",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-classificationEntry"
+    },
+    {
+      "file": "V2-Object-Property-containsSourceRecord.md",
+      "page": "V2 Object Property containsSourceRecord",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-containsSourceRecord"
+    },
+    {
+      "file": "V2-Object-Property-contextClassificationEntry.md",
+      "page": "V2 Object Property contextClassificationEntry",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-contextClassificationEntry"
+    },
+    {
+      "file": "V2-Object-Property-contextClassificationJurisdiction.md",
+      "page": "V2 Object Property contextClassificationJurisdiction",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-contextClassificationJurisdiction"
+    },
+    {
+      "file": "V2-Object-Property-contextClassificationProduct.md",
+      "page": "V2 Object Property contextClassificationProduct",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-contextClassificationProduct"
+    },
+    {
+      "file": "V2-Object-Property-dependencyDependent.md",
+      "page": "V2 Object Property dependencyDependent",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-dependencyDependent"
+    },
+    {
+      "file": "V2-Object-Property-dependencyProvider.md",
+      "page": "V2 Object Property dependencyProvider",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-dependencyProvider"
+    },
+    {
+      "file": "V2-Object-Property-disruptionAffects.md",
+      "page": "V2 Object Property disruptionAffects",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-disruptionAffects"
+    },
+    {
+      "file": "V2-Object-Property-entryInScheme.md",
+      "page": "V2 Object Property entryInScheme",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-entryInScheme"
+    },
+    {
+      "file": "V2-Object-Property-evidenceAssertion.md",
+      "page": "V2 Object Property evidenceAssertion",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-evidenceAssertion"
+    },
+    {
+      "file": "V2-Object-Property-evidenceRecord.md",
+      "page": "V2 Object Property evidenceRecord",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-evidenceRecord"
+    },
+    {
+      "file": "V2-Object-Property-generatedAssertion.md",
+      "page": "V2 Object Property generatedAssertion",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-generatedAssertion"
+    },
+    {
+      "file": "V2-Object-Property-hasActiveSubstance.md",
+      "page": "V2 Object Property hasActiveSubstance",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-hasActiveSubstance"
+    },
+    {
+      "file": "V2-Object-Property-hasDatasetRelease.md",
+      "page": "V2 Object Property hasDatasetRelease",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-hasDatasetRelease"
+    },
+    {
+      "file": "V2-Object-Property-hasDosageForm.md",
+      "page": "V2 Object Property hasDosageForm",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-hasDosageForm"
+    },
+    {
+      "file": "V2-Object-Property-hasMatchConfidence.md",
+      "page": "V2 Object Property hasMatchConfidence",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-hasMatchConfidence"
+    },
+    {
+      "file": "V2-Object-Property-hasPackageConfiguration.md",
+      "page": "V2 Object Property hasPackageConfiguration",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-hasPackageConfiguration"
+    },
+    {
+      "file": "V2-Object-Property-hasStrength.md",
+      "page": "V2 Object Property hasStrength",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-hasStrength"
+    },
+    {
+      "file": "V2-Object-Property-identifierEntity.md",
+      "page": "V2 Object Property identifierEntity",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-identifierEntity"
+    },
+    {
+      "file": "V2-Object-Property-identifierScheme.md",
+      "page": "V2 Object Property identifierScheme",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-identifierScheme"
+    },
+    {
+      "file": "V2-Object-Property-listingJurisdiction.md",
+      "page": "V2 Object Property listingJurisdiction",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-listingJurisdiction"
+    },
+    {
+      "file": "V2-Object-Property-listingPresentation.md",
+      "page": "V2 Object Property listingPresentation",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-listingPresentation"
+    },
+    {
+      "file": "V2-Object-Property-listingResponsibleOrganization.md",
+      "page": "V2 Object Property listingResponsibleOrganization",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-listingResponsibleOrganization"
+    },
+    {
+      "file": "V2-Object-Property-locatedIn.md",
+      "page": "V2 Object Property locatedIn",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-locatedIn"
+    },
+    {
+      "file": "V2-Object-Property-maintainsDataset.md",
+      "page": "V2 Object Property maintainsDataset",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-maintainsDataset"
+    },
+    {
+      "file": "V2-Object-Property-matchObject.md",
+      "page": "V2 Object Property matchObject",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-matchObject"
+    },
+    {
+      "file": "V2-Object-Property-matchSubject.md",
+      "page": "V2 Object Property matchSubject",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-matchSubject"
+    },
+    {
+      "file": "V2-Object-Property-observationResultAbout.md",
+      "page": "V2 Object Property observationResultAbout",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-observationResultAbout"
+    },
+    {
+      "file": "V2-Object-Property-operates.md",
+      "page": "V2 Object Property operates",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-operates"
+    },
+    {
+      "file": "V2-Object-Property-operationFacility.md",
+      "page": "V2 Object Property operationFacility",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-operationFacility"
+    },
+    {
+      "file": "V2-Object-Property-operationOrganization.md",
+      "page": "V2 Object Property operationOrganization",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-operationOrganization"
+    },
+    {
+      "file": "V2-Object-Property-presentationOf.md",
+      "page": "V2 Object Property presentationOf",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-presentationOf"
+    },
+    {
+      "file": "V2-Object-Property-producesObservationResult.md",
+      "page": "V2 Object Property producesObservationResult",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-producesObservationResult"
+    },
+    {
+      "file": "V2-Object-Property-registrationAuthority.md",
+      "page": "V2 Object Property registrationAuthority",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-registrationAuthority"
+    },
+    {
+      "file": "V2-Object-Property-registrationEntity.md",
+      "page": "V2 Object Property registrationEntity",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-registrationEntity"
+    },
+    {
+      "file": "V2-Object-Property-registrationJurisdiction.md",
+      "page": "V2 Object Property registrationJurisdiction",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-registrationJurisdiction"
+    },
+    {
+      "file": "V2-Object-Property-riskAssessmentConcerns.md",
+      "page": "V2 Object Property riskAssessmentConcerns",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-riskAssessmentConcerns"
+    },
+    {
+      "file": "V2-Object-Property-riskTreatmentAddresses.md",
+      "page": "V2 Object Property riskTreatmentAddresses",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-riskTreatmentAddresses"
+    },
+    {
+      "file": "V2-Object-Property-shortageJurisdiction.md",
+      "page": "V2 Object Property shortageJurisdiction",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-shortageJurisdiction"
+    },
+    {
+      "file": "V2-Object-Property-shortagePresentation.md",
+      "page": "V2 Object Property shortagePresentation",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-shortagePresentation"
+    },
+    {
+      "file": "V2-Object-Property-shortageProduct.md",
+      "page": "V2 Object Property shortageProduct",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-shortageProduct"
+    },
+    {
+      "file": "V2-Object-Property-usedSourceArtifact.md",
+      "page": "V2 Object Property usedSourceArtifact",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-usedSourceArtifact"
+    },
+    {
+      "file": "V2-Object-Property-withinCountry.md",
+      "page": "V2 Object Property withinCountry",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-withinCountry"
+    },
+    {
+      "file": "V2-Object-Property-withinRegion.md",
+      "page": "V2 Object Property withinRegion",
+      "primary_issue": "234",
+      "slug": "V2-Object-Property-withinRegion"
+    },
+    {
+      "file": "V2-Datatype-Property-identifierLexicalValue.md",
+      "page": "V2 Datatype Property identifierLexicalValue",
+      "primary_issue": "234",
+      "slug": "V2-Datatype-Property-identifierLexicalValue"
+    },
+    {
+      "file": "V2-Datatype-Property-measureNumericValue.md",
+      "page": "V2 Datatype Property measureNumericValue",
+      "primary_issue": "234",
+      "slug": "V2-Datatype-Property-measureNumericValue"
+    },
+    {
+      "file": "V2-Datatype-Property-measureUnitLabel.md",
+      "page": "V2 Datatype Property measureUnitLabel",
+      "primary_issue": "234",
+      "slug": "V2-Datatype-Property-measureUnitLabel"
+    },
+    {
+      "file": "V2-Datatype-Property-validFrom.md",
+      "page": "V2 Datatype Property validFrom",
+      "primary_issue": "234",
+      "slug": "V2-Datatype-Property-validFrom"
+    },
+    {
+      "file": "V2-Datatype-Property-validTo.md",
+      "page": "V2 Datatype Property validTo",
+      "primary_issue": "234",
+      "slug": "V2-Datatype-Property-validTo"
+    },
+    {
+      "file": "V2-Ontology-Reference.md",
+      "page": "V2 Ontology Reference",
+      "primary_issue": "234",
+      "slug": "V2-Ontology-Reference"
     }
   ],
   "schema_version": 1,
-  "source_commit": "8bcc448f8b6098fba47293503711c8c1022e5e6d",
+  "source_commit": "3a146fa61b04148a35c8ed0542d9f5a100e33d7e",
   "source_repository": "ArazSaieArasi3/CM-PharmE"
 }
