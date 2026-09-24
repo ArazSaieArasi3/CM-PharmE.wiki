@@ -224,6 +224,7 @@
     "V2-Object-Property-withinCountry.md",
     "V2-Object-Property-withinRegion.md",
     "V2-Observatory-and-Demonstrators.md",
+    "V2-Ontology-Diagram-Suite.md",
     "V2-Ontology-Reference.md",
     "V2-Reproducibility-and-Release-Plan.md",
     "V2-Research-Program-and-Gates.md",
@@ -235,7 +236,7 @@
     "Wiki-Versioning-and-Lifecycle.md",
     "_Sidebar.md"
   ],
-  "managed_page_count": 230,
+  "managed_page_count": 231,
   "pages": [
     {
       "file": "Home.md",
@@ -1616,9 +1617,15 @@
       "page": "V2 Ontology Reference",
       "primary_issue": "234",
       "slug": "V2-Ontology-Reference"
+    },
+    {
+      "file": "V2-Ontology-Diagram-Suite.md",
+      "page": "V2 Ontology Diagram Suite",
+      "primary_issue": "235",
+      "slug": "V2-Ontology-Diagram-Suite"
     }
   ],
   "schema_version": 1,
-  "source_commit": "18eabf4e6a820f8be614add32f41659e5203f99a",
+  "source_commit": "575e9224ab1337d843264e82e2aa0c4257da9abf",
   "source_repository": "ArazSaieArasi3/CM-PharmE"
 }
