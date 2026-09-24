@@ -4,6 +4,7 @@
   "documentation_maturity": "Stable",
   "managed_files": [
     "Acronyms.md",
+    "Applications-Guide.md",
     "Applications-and-Boundaries.md",
     "CM-PharmE-1.x.md",
     "CM-PharmE-2.0.md",
@@ -12,19 +13,27 @@
     "Continuity-Refinement-and-Novelty.md",
     "Cross-Version-Comparison-Limits.md",
     "Current-Status-and-Limitations.md",
+    "Data-and-Database-Guide.md",
     "Dataset-and-Source-Index.md",
+    "Documentation-History-and-Governance.md",
     "Domain-and-Module-Index.md",
     "Evaluation-Artifact-Index.md",
     "Evaluation-and-Assurance.md",
+    "Evaluation-and-Reproducibility-Guide.md",
     "Gate-and-Claim-Dispositions.md",
     "Glossary.md",
     "Home.md",
+    "Knowledge-Graph-and-Queries-Guide.md",
+    "Ontology-and-Conceptual-Model-Guide.md",
     "Project-Overview.md",
+    "Publications-and-Citation-Guide.md",
     "Publications.md",
+    "Reference-Guide.md",
     "Relation-Index.md",
     "Repository-Artifact-Index.md",
     "Repository-and-Branch-Policy.md",
     "Reproducibility-Guide.md",
+    "Research-Guide.md",
     "Scope-and-Research-Boundaries.md",
     "V1-Concepts.md",
     "V1-Conceptual-Model.md",
@@ -61,7 +70,7 @@
     "Wiki-Versioning-and-Lifecycle.md",
     "_Sidebar.md"
   ],
-  "managed_page_count": 56,
+  "managed_page_count": 65,
   "pages": [
     {
       "file": "Home.md",
@@ -398,9 +407,63 @@
       "page": "Applications and Boundaries",
       "primary_issue": "205",
       "slug": "Applications-and-Boundaries"
+    },
+    {
+      "file": "Research-Guide.md",
+      "page": "Research Guide",
+      "primary_issue": "230",
+      "slug": "Research-Guide"
+    },
+    {
+      "file": "Ontology-and-Conceptual-Model-Guide.md",
+      "page": "Ontology and Conceptual Model Guide",
+      "primary_issue": "230",
+      "slug": "Ontology-and-Conceptual-Model-Guide"
+    },
+    {
+      "file": "Data-and-Database-Guide.md",
+      "page": "Data and Database Guide",
+      "primary_issue": "230",
+      "slug": "Data-and-Database-Guide"
+    },
+    {
+      "file": "Knowledge-Graph-and-Queries-Guide.md",
+      "page": "Knowledge Graph and Queries Guide",
+      "primary_issue": "230",
+      "slug": "Knowledge-Graph-and-Queries-Guide"
+    },
+    {
+      "file": "Evaluation-and-Reproducibility-Guide.md",
+      "page": "Evaluation and Reproducibility Guide",
+      "primary_issue": "230",
+      "slug": "Evaluation-and-Reproducibility-Guide"
+    },
+    {
+      "file": "Applications-Guide.md",
+      "page": "Applications Guide",
+      "primary_issue": "230",
+      "slug": "Applications-Guide"
+    },
+    {
+      "file": "Publications-and-Citation-Guide.md",
+      "page": "Publications and Citation Guide",
+      "primary_issue": "230",
+      "slug": "Publications-and-Citation-Guide"
+    },
+    {
+      "file": "Reference-Guide.md",
+      "page": "Reference Guide",
+      "primary_issue": "230",
+      "slug": "Reference-Guide"
+    },
+    {
+      "file": "Documentation-History-and-Governance.md",
+      "page": "Documentation History and Governance",
+      "primary_issue": "230",
+      "slug": "Documentation-History-and-Governance"
     }
   ],
   "schema_version": 1,
-  "source_commit": "473601a722d020462580f2a6a30e3c36be230146",
+  "source_commit": "770fa315b572074f0c1b7d212d588e27e775655b",
   "source_repository": "ArazSaieArasi3/CM-PharmE"
 }
