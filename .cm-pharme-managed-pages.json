@@ -54,6 +54,7 @@
     "V1-to-V2-Evidence-and-Provenance.md",
     "V1-to-V2-Relation-Migration.md",
     "V1-to-V2-Research-Evolution.md",
+    "V2-API-and-Query-Boundary.md",
     "V2-Concept-C001-Organization.md",
     "V2-Concept-C002-Ecosystem-Participant.md",
     "V2-Concept-C003-Regulatory-Authority.md",
@@ -143,6 +144,7 @@
     "V2-Concept-C087-Clinical-Care-Participant.md",
     "V2-Concept-and-Relation-Discovery.md",
     "V2-Data-Infrastructure.md",
+    "V2-Data-KG-Architecture.md",
     "V2-Database-Data-Dictionary.md",
     "V2-Database-ERD-Suite.md",
     "V2-Database-Reference.md",
@@ -153,9 +155,11 @@
     "V2-Datatype-Property-measureUnitLabel.md",
     "V2-Datatype-Property-validFrom.md",
     "V2-Datatype-Property-validTo.md",
+    "V2-End-to-End-Data-Trace.md",
     "V2-Evaluation-E1-E13.md",
     "V2-Formal-Ontology-and-SHACL.md",
     "V2-Human-Ontology-Review.md",
+    "V2-KG-Generation-and-Query.md",
     "V2-Limitations-and-Deferred-Work.md",
     "V2-Manuscript-and-Claim-Traceability.md",
     "V2-Module-01-Ecosystem-Organization.md",
@@ -229,9 +233,12 @@
     "V2-Object-Property-withinRegion.md",
     "V2-Observatory-and-Demonstrators.md",
     "V2-Ontology-Diagram-Suite.md",
+    "V2-Ontology-RDB-RDF-Mapping.md",
     "V2-Ontology-Reference.md",
+    "V2-Provenance-and-Evidence-Flow.md",
     "V2-Reproducibility-and-Release-Plan.md",
     "V2-Research-Program-and-Gates.md",
+    "V2-SQL-SPARQL-Equivalence.md",
     "V2-Table-assertion.md",
     "V2-Table-classification-entry.md",
     "V2-Table-dataset-release.md",
@@ -264,7 +271,7 @@
     "Wiki-Versioning-and-Lifecycle.md",
     "_Sidebar.md"
   ],
-  "managed_page_count": 259,
+  "managed_page_count": 266,
   "pages": [
     {
       "file": "Home.md",
@@ -1653,6 +1660,48 @@
       "slug": "V2-Ontology-Diagram-Suite"
     },
     {
+      "file": "V2-Data-KG-Architecture.md",
+      "page": "V2 Data and KG Architecture",
+      "primary_issue": "237",
+      "slug": "V2-Data-KG-Architecture"
+    },
+    {
+      "file": "V2-Provenance-and-Evidence-Flow.md",
+      "page": "V2 Provenance and Evidence Flow",
+      "primary_issue": "237",
+      "slug": "V2-Provenance-and-Evidence-Flow"
+    },
+    {
+      "file": "V2-Ontology-RDB-RDF-Mapping.md",
+      "page": "V2 Ontology RDB RDF Mapping",
+      "primary_issue": "237",
+      "slug": "V2-Ontology-RDB-RDF-Mapping"
+    },
+    {
+      "file": "V2-KG-Generation-and-Query.md",
+      "page": "V2 KG Generation and Query",
+      "primary_issue": "237",
+      "slug": "V2-KG-Generation-and-Query"
+    },
+    {
+      "file": "V2-SQL-SPARQL-Equivalence.md",
+      "page": "V2 SQL SPARQL Equivalence",
+      "primary_issue": "237",
+      "slug": "V2-SQL-SPARQL-Equivalence"
+    },
+    {
+      "file": "V2-API-and-Query-Boundary.md",
+      "page": "V2 API and Query Boundary",
+      "primary_issue": "237",
+      "slug": "V2-API-and-Query-Boundary"
+    },
+    {
+      "file": "V2-End-to-End-Data-Trace.md",
+      "page": "V2 End-to-End Data Trace",
+      "primary_issue": "237",
+      "slug": "V2-End-to-End-Data-Trace"
+    },
+    {
       "file": "V2-Table-dataset.md",
       "page": "V2 Table dataset",
       "primary_issue": "236",
@@ -1822,6 +1871,6 @@
     }
   ],
   "schema_version": 1,
-  "source_commit": "6e4d340aefe03f8670794c92e913bca0a08a01c7",
+  "source_commit": "b90aa4a2f63416a13f0cce9a41c7b5c5262dc99b",
   "source_repository": "ArazSaieArasi3/CM-PharmE"
 }
