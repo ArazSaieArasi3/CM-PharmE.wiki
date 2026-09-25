@@ -143,6 +143,10 @@
     "V2-Concept-C087-Clinical-Care-Participant.md",
     "V2-Concept-and-Relation-Discovery.md",
     "V2-Data-Infrastructure.md",
+    "V2-Database-Data-Dictionary.md",
+    "V2-Database-ERD-Suite.md",
+    "V2-Database-Reference.md",
+    "V2-Database-Views.md",
     "V2-Dataset-Landscape-and-Provenance.md",
     "V2-Datatype-Property-identifierLexicalValue.md",
     "V2-Datatype-Property-measureNumericValue.md",
@@ -228,6 +232,30 @@
     "V2-Ontology-Reference.md",
     "V2-Reproducibility-and-Release-Plan.md",
     "V2-Research-Program-and-Gates.md",
+    "V2-Table-assertion.md",
+    "V2-Table-classification-entry.md",
+    "V2-Table-dataset-release.md",
+    "V2-Table-dataset.md",
+    "V2-Table-diagnosis-reference.md",
+    "V2-Table-entity-match-assertion.md",
+    "V2-Table-evidence-support.md",
+    "V2-Table-facility-operation.md",
+    "V2-Table-facility.md",
+    "V2-Table-geography-alias.md",
+    "V2-Table-geography.md",
+    "V2-Table-identifier-assignment.md",
+    "V2-Table-identifier-scheme.md",
+    "V2-Table-medicinal-product.md",
+    "V2-Table-medicine-shortage-situation.md",
+    "V2-Table-observation-result.md",
+    "V2-Table-organization.md",
+    "V2-Table-pharmaceutical-substance.md",
+    "V2-Table-product-classification-assignment.md",
+    "V2-Table-product-classification-scheme.md",
+    "V2-Table-product-presentation.md",
+    "V2-Table-regulatory-jurisdiction.md",
+    "V2-Table-source-record.md",
+    "V2-Table-transformation-run.md",
     "V2-UFO-and-OntoUML-Architecture.md",
     "Version-and-Release-Index.md",
     "Wiki-Authoring-Standard.md",
@@ -236,7 +264,7 @@
     "Wiki-Versioning-and-Lifecycle.md",
     "_Sidebar.md"
   ],
-  "managed_page_count": 231,
+  "managed_page_count": 259,
   "pages": [
     {
       "file": "Home.md",
@@ -1623,9 +1651,177 @@
       "page": "V2 Ontology Diagram Suite",
       "primary_issue": "235",
       "slug": "V2-Ontology-Diagram-Suite"
+    },
+    {
+      "file": "V2-Table-dataset.md",
+      "page": "V2 Table dataset",
+      "primary_issue": "236",
+      "slug": "V2-Table-dataset"
+    },
+    {
+      "file": "V2-Table-dataset-release.md",
+      "page": "V2 Table dataset_release",
+      "primary_issue": "236",
+      "slug": "V2-Table-dataset-release"
+    },
+    {
+      "file": "V2-Table-transformation-run.md",
+      "page": "V2 Table transformation_run",
+      "primary_issue": "236",
+      "slug": "V2-Table-transformation-run"
+    },
+    {
+      "file": "V2-Table-source-record.md",
+      "page": "V2 Table source_record",
+      "primary_issue": "236",
+      "slug": "V2-Table-source-record"
+    },
+    {
+      "file": "V2-Table-geography.md",
+      "page": "V2 Table geography",
+      "primary_issue": "236",
+      "slug": "V2-Table-geography"
+    },
+    {
+      "file": "V2-Table-geography-alias.md",
+      "page": "V2 Table geography_alias",
+      "primary_issue": "236",
+      "slug": "V2-Table-geography-alias"
+    },
+    {
+      "file": "V2-Table-regulatory-jurisdiction.md",
+      "page": "V2 Table regulatory_jurisdiction",
+      "primary_issue": "236",
+      "slug": "V2-Table-regulatory-jurisdiction"
+    },
+    {
+      "file": "V2-Table-organization.md",
+      "page": "V2 Table organization",
+      "primary_issue": "236",
+      "slug": "V2-Table-organization"
+    },
+    {
+      "file": "V2-Table-facility.md",
+      "page": "V2 Table facility",
+      "primary_issue": "236",
+      "slug": "V2-Table-facility"
+    },
+    {
+      "file": "V2-Table-facility-operation.md",
+      "page": "V2 Table facility_operation",
+      "primary_issue": "236",
+      "slug": "V2-Table-facility-operation"
+    },
+    {
+      "file": "V2-Table-pharmaceutical-substance.md",
+      "page": "V2 Table pharmaceutical_substance",
+      "primary_issue": "236",
+      "slug": "V2-Table-pharmaceutical-substance"
+    },
+    {
+      "file": "V2-Table-medicinal-product.md",
+      "page": "V2 Table medicinal_product",
+      "primary_issue": "236",
+      "slug": "V2-Table-medicinal-product"
+    },
+    {
+      "file": "V2-Table-product-presentation.md",
+      "page": "V2 Table product_presentation",
+      "primary_issue": "236",
+      "slug": "V2-Table-product-presentation"
+    },
+    {
+      "file": "V2-Table-identifier-scheme.md",
+      "page": "V2 Table identifier_scheme",
+      "primary_issue": "236",
+      "slug": "V2-Table-identifier-scheme"
+    },
+    {
+      "file": "V2-Table-identifier-assignment.md",
+      "page": "V2 Table identifier_assignment",
+      "primary_issue": "236",
+      "slug": "V2-Table-identifier-assignment"
+    },
+    {
+      "file": "V2-Table-product-classification-scheme.md",
+      "page": "V2 Table product_classification_scheme",
+      "primary_issue": "236",
+      "slug": "V2-Table-product-classification-scheme"
+    },
+    {
+      "file": "V2-Table-classification-entry.md",
+      "page": "V2 Table classification_entry",
+      "primary_issue": "236",
+      "slug": "V2-Table-classification-entry"
+    },
+    {
+      "file": "V2-Table-product-classification-assignment.md",
+      "page": "V2 Table product_classification_assignment",
+      "primary_issue": "236",
+      "slug": "V2-Table-product-classification-assignment"
+    },
+    {
+      "file": "V2-Table-diagnosis-reference.md",
+      "page": "V2 Table diagnosis_reference",
+      "primary_issue": "236",
+      "slug": "V2-Table-diagnosis-reference"
+    },
+    {
+      "file": "V2-Table-assertion.md",
+      "page": "V2 Table assertion",
+      "primary_issue": "236",
+      "slug": "V2-Table-assertion"
+    },
+    {
+      "file": "V2-Table-evidence-support.md",
+      "page": "V2 Table evidence_support",
+      "primary_issue": "236",
+      "slug": "V2-Table-evidence-support"
+    },
+    {
+      "file": "V2-Table-observation-result.md",
+      "page": "V2 Table observation_result",
+      "primary_issue": "236",
+      "slug": "V2-Table-observation-result"
+    },
+    {
+      "file": "V2-Table-entity-match-assertion.md",
+      "page": "V2 Table entity_match_assertion",
+      "primary_issue": "236",
+      "slug": "V2-Table-entity-match-assertion"
+    },
+    {
+      "file": "V2-Table-medicine-shortage-situation.md",
+      "page": "V2 Table medicine_shortage_situation",
+      "primary_issue": "236",
+      "slug": "V2-Table-medicine-shortage-situation"
+    },
+    {
+      "file": "V2-Database-Data-Dictionary.md",
+      "page": "V2 Database Data Dictionary",
+      "primary_issue": "236",
+      "slug": "V2-Database-Data-Dictionary"
+    },
+    {
+      "file": "V2-Database-Views.md",
+      "page": "V2 Database Views",
+      "primary_issue": "236",
+      "slug": "V2-Database-Views"
+    },
+    {
+      "file": "V2-Database-Reference.md",
+      "page": "V2 Database Reference",
+      "primary_issue": "236",
+      "slug": "V2-Database-Reference"
+    },
+    {
+      "file": "V2-Database-ERD-Suite.md",
+      "page": "V2 Database ERD Suite",
+      "primary_issue": "236",
+      "slug": "V2-Database-ERD-Suite"
     }
   ],
   "schema_version": 1,
-  "source_commit": "8de7b9a5e9cebbd3fe8d6a6f07807ba5df5fd24b",
+  "source_commit": "ef1aacdf93c58936c862b877938f12706d45ed8a",
   "source_repository": "ArazSaieArasi3/CM-PharmE"
 }
