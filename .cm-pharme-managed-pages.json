@@ -1,7 +1,7 @@
 {
-  "baseline_declared": false,
+  "baseline_declared": true,
   "candidate_wiki_baseline": "WB-2026.10.1",
-  "documentation_maturity": "Source-complete; public QA pending",
+  "documentation_maturity": "Stable released M1 documentation increment; full V2 evolving",
   "managed_files": [
     "Acronyms.md",
     "Applications-Guide.md",
@@ -1878,6 +1878,6 @@
     }
   ],
   "schema_version": 1,
-  "source_commit": "96b257d26d18419d4f65047fbd4d9d37b95b611e",
+  "source_commit": "b088e2eb9fc9cfefad4fadc56d085b1134ebb5cf",
   "source_repository": "ArazSaieArasi3/CM-PharmE"
 }
