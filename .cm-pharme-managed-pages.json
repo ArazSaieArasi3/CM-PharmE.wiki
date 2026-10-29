@@ -1,7 +1,7 @@
 {
-  "baseline_declared": true,
-  "candidate_wiki_baseline": "WB-2026.09.1",
-  "documentation_maturity": "Stable",
+  "baseline_declared": false,
+  "candidate_wiki_baseline": "WB-2026.10.1",
+  "documentation_maturity": "Source-complete; public QA pending",
   "managed_files": [
     "Acronyms.md",
     "Applications-Guide.md",
@@ -26,6 +26,7 @@
     "Glossary.md",
     "Home.md",
     "Knowledge-Graph-and-Queries-Guide.md",
+    "M1-Provenance-Core-2.1.0.md",
     "Ontology-and-Conceptual-Model-Guide.md",
     "Project-Overview.md",
     "Publications-and-Citation-Guide.md",
@@ -271,7 +272,7 @@
     "Wiki-Versioning-and-Lifecycle.md",
     "_Sidebar.md"
   ],
-  "managed_page_count": 266,
+  "managed_page_count": 267,
   "pages": [
     {
       "file": "Home.md",
@@ -1702,6 +1703,12 @@
       "slug": "V2-End-to-End-Data-Trace"
     },
     {
+      "file": "M1-Provenance-Core-2.1.0.md",
+      "page": "M1 Provenance Core 2.1.0",
+      "primary_issue": "337",
+      "slug": "M1-Provenance-Core-2.1.0"
+    },
+    {
       "file": "V2-Table-dataset.md",
       "page": "V2 Table dataset",
       "primary_issue": "236",
@@ -1871,6 +1878,6 @@
     }
   ],
   "schema_version": 1,
-  "source_commit": "61025372bae686c4531a79c29231f7bedbf41431",
+  "source_commit": "96b257d26d18419d4f65047fbd4d9d37b95b611e",
   "source_repository": "ArazSaieArasi3/CM-PharmE"
 }
